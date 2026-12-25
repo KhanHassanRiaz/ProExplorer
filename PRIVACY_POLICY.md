@@ -1,6 +1,6 @@
 # ProExplorer Privacy Policy
 
-**Last updated: December 16, 2026**
+**Last updated: December 25, 2026**
 
 ProExplorer helps blind and low-vision people explore maps using spoken descriptions and high-contrast visuals. This policy explains what information the app uses and where it goes.
 
