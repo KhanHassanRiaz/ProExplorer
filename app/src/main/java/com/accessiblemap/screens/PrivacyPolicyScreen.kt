@@ -23,7 +23,7 @@ fun PrivacyPolicyScreen() {
         Column(
             Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 4.dp)
         ) {
-            Text("ProExplorer · Updated December 16, 2026", color = HC.Cyan, fontSize = 15.sp)
+            Text("ProExplorer · Updated December 25, 2026", color = HC.Cyan, fontSize = 15.sp)
             PolicySection("Information used on your device",
                 "If you allow location access, ProExplorer uses your current device location while the live map is open to show your position, describe nearby places, and support place search and walking directions. You can deny or revoke this permission in Android settings. Search and world exploration remain available without it. Your preferences, including speech speed, direction style and Urdu voice choice, are stored on your device.")
             PolicySection("Requests to online services",
