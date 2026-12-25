@@ -11,6 +11,15 @@ high-contrast colours. See [VISION.md](VISION.md) for what the app is for and [P
 adb install -r app\build\outputs\apk\debug\app-debug.apk
 ```
 
+## Play Store release
+
+```
+.\gradlew.bat bundleRelease
+```
+
+Runs the unit tests, gives the build the next number from `version.txt` (version `1.0.<number>`) and keeps a copy in `releases/`.
+Commit `version.txt` after uploading. Needs `keystore.properties` and the upload key.
+
 ## How to use
 
 **Home** has two big buttons, **Live Map** and **Explore the World**, plus **Settings** (speech speed, clock directions, distance while exploring, Urdu voice).

@@ -13,6 +13,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.TextStyle
 import com.accessiblemap.net.Google
 import kotlinx.coroutines.launch
@@ -153,6 +154,10 @@ fun SettingsScreen(onPrivacy: () -> Unit) {
                 // The app's policy is available in an accessible, scrollable screen.
                 onPrivacy()
             }
+            val context = LocalContext.current
+            val version = remember { context.packageManager.getPackageInfo(context.packageName, 0).versionName }
+            Text("ProExplorer version $version", color = HC.Fg, fontSize = 15.sp,
+                modifier = Modifier.padding(horizontal = 12.dp))
         }
     }
 }

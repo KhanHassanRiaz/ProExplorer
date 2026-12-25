@@ -13,6 +13,7 @@
 /app/.cxx
 /app/.externalNativeBuild
 /.kotlin
+/releases
 /.tmp
 /assits
 /play_store/*.png
